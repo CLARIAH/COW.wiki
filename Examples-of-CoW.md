@@ -26,10 +26,10 @@ results in
 The more interesting part is in describing the data itself. Suppose we would CoW the following table:
 ```
 properties_name_in_uri	Dienstboden
-buurt-a	82.17	1.5
-buurt-b	83.55	2.32
-buurt-c	77.54	1.96
-buurt-d	68.32	1.37
+buurt-a	1.5
+buurt-b	2.32
+buurt-c	1.96
+buurt-d	1.37
 ```
 
 It would result in a JSON file containing the following table schema:
@@ -58,4 +58,28 @@ The `?s` consists of the base uri (here: `https://iisg.amsterdam`) and the row n
     "aboutUrl": "{_row}", 
     "columns": [
 ```
-xxx continue here why _row could be nice to start out with, what the danger is and how to improve on it xxx
+The `{_row}` part needs some explaining. The `{}` indicate that CoW needs to do something special, some `Jinja`. Here the `Jinja` is to add to the aboutUrl a `_row`, are a row number as we humans would call it. So the `aboutUrl` is constructed from:
+* the base URI: defined with `"@base": "https://iisg.amsterdam/", `
+* the `"aboutUrl"` under `"tableSchema"`: `{_row}`
+resulting for row 0 in
+```
+<https://iisg.amsterdam/0> <https://iisg.amsterdam/vocab/properties_name_in_uri> "buurt-a"^^<http://www.w3.org/2001/XMLSchema#string>
+?s                         ?p                                                    ?o
+```
+So, as we humans would say: the relationship between the first row (row 0) and a piece of text called "buurt-a" is something referred to as `<https://iisg.amsterdam/vocab/properties_name_in_uri>`. None of this is really helpful at this point. Let's look at the data again:
+
+```
+properties_name_in_uri	Dienstboden
+buurt-a	1.5
+buurt-b	2.32
+buurt-c	1.96
+buurt-d	1.37
+```
+So we have two columns by four rows table. The name of the first column is "properties_name_in_uri" and the name of the second columns is "Dienstboden". Now the Dutchies may have figured this out, but apparently these data are about neighbourhoods (="buurt") and the amount of maids (="Dienstboden") living there (hopefully per 100 inhabitants or so, otherwhise the 1.5 is pretty messy). Anyway: none of this would be obvious to you without some provenance. So let's fix that first.
+
+
+
+
+
+
+ ), specifically to take the xxx continue here why _row could be nice to start out with, what the danger is and how to improve on it xxx
