@@ -75,8 +75,19 @@ buurt-b	2.32
 buurt-c	1.96
 buurt-d	1.37
 ```
-So we have two columns by four rows table. The name of the first column is "properties_name_in_uri" and the name of the second columns is "Dienstboden". Now the Dutchies may have figured this out, but apparently these data are about neighbourhoods (="buurt") and the amount of maids (="Dienstboden") living there (hopefully per 100 inhabitants or so, otherwhise the 1.5 is pretty messy). Anyway: none of this would be obvious to you without some provenance. So let's fix that first.
-
+So we have a two columns by four rows table. The name of the first column is "properties_name_in_uri" and the name of the second columns is "Dienstboden". Now the Dutchies may have figured this out, but apparently these data are about neighbourhoods (="buurt") and the amount of maids (="Dienstboden") living there (hopefully per 100 inhabitants or so, otherwhise the 1.5 is pretty messy). Anyway: none of this would be obvious to you without some provenance. So let's fix that first by looking more specifically at a column:
+```
+   {
+        "@id": "https://iisg.amsterdam/buurt6.csv/column/properties_name_in_uri", 
+        "datatype": "string", 
+        "dc:description": "properties_name_in_uri", 
+        "name": "properties_name_in_uri", 
+        "titles": [
+          "properties_name_in_uri"
+        ]
+      },
+```
+So our column `properties_name_in_uri` is referred to by a URI: `https://iisg.amsterdam/buurt6.csv/column/properties_name_in_uri` 
 
 
 
