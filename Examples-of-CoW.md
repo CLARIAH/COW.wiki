@@ -87,9 +87,28 @@ So we have a two columns by four rows table. The name of the first column is "pr
         ]
       },
 ```
-So our column `properties_name_in_uri` is referred to by a URI: `https://iisg.amsterdam/buurt6.csv/column/properties_name_in_uri` 
+So our column `properties_name_in_uri` is referred to by a URI: `https://iisg.amsterdam/buurt6.csv/column/properties_name_in_uri`, is of datatype `string` (i.e. the values in our column are pieces of texts), is described as `"properties_name_in_uri"` and its `name` as referred to in the .csv file is `"properties_name_in_uri"`.
 
+Let's make that a bit more sensible, by changing the description and title:
+```
+   {
+        "@id": "https://iisg.amsterdam/buurt6.csv/column/properties_name_in_uri", 
+        "datatype": "string", 
+        "dc:description": "Name of neighbourhood as described in the dataset", 
+        "name": "properties_name_in_uri", 
+        "titles": [
+          "Property name of neighbourhood in the URI"
+        ]
+      },
+```
+which would result in 'triples' such as:
+```
+<https://iisg.amsterdam/buurt6.csv/column/properties_name_in_uri> <http://purl.org/dc/terms/description> "Name of neighbourhood as described in the dataset"@en <https://iisg.amsterdambuurt6/provenance/1319c6ae/2018-04-13T18:17> .
 
+<https://iisg.amsterdam/0> <https://iisg.amsterdam/vocab/properties_name_in_uri> "buurt-a"^^<http://www.w3.org/2001/XMLSchema#string> <https://iisg.amsterdambuurt6/assertion/1319c6ae/2018-04-13T18:17> .
+```
+
+NOTE: These are actually not triples! These are called 'nquads' as their are 4 statements. The first three are your regular `?s ?p ?o` and the third lists the graph in which these triples reside. A graph is a collection of triples. So some of our triples are stored in a graph referred to as 'provenance' and others are stored in a graph called 'assertion'.
 
 
 
