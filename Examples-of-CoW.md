@@ -52,4 +52,10 @@ And result in triples such as this one:
 ?s                          ?p                                         ?o
 ```
 
-
+The `?s` consists of the base uri (here: `https://iisg.amsterdam`) and the row number of the file (the first row, is `0`). Why the row-number? Well, that's defined by default in this part of the table schema:
+```
+"tableSchema": {
+    "aboutUrl": "{_row}", 
+    "columns": [
+```
+xxx continue here why _row could be nice to start out with, what the danger is and how to improve on it xxx
