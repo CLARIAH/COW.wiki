@@ -108,8 +108,4 @@ which would result in 'triples' such as:
 <https://iisg.amsterdam/0> <https://iisg.amsterdam/vocab/properties_name_in_uri> "buurt-a"^^<http://www.w3.org/2001/XMLSchema#string> <https://iisg.amsterdambuurt6/assertion/1319c6ae/2018-04-13T18:17> .
 ```
 
-NOTE: These are actually not triples! These are called 'nquads' as their are 4 statements. The first three are your regular `?s ?p ?o` and the third lists the graph in which these triples reside. A graph is a collection of triples. So some of our triples are stored in a graph referred to as 'provenance' and others are stored in a graph called 'assertion'.
-
-
-
- ), specifically to take the xxx continue here why _row could be nice to start out with, what the danger is and how to improve on it xxx
+NOTE: These are actually not triples! These are called 'nquads' as there are 4 statements. The first three are your regular `?s ?p ?o` and the fourth lists the graph in which these triples reside. A graph is a collection of triples. So some of our triples are stored in a graph referred to as 'provenance' and others are stored in a graph called 'assertion'.
