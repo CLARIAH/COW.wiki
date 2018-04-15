@@ -5,7 +5,7 @@ When transforming data into Linked Data, it is important to define the datatype 
 * xsd:float for numbers with decimals
 * xsd:gYear to describe years
 
-By default CoW reports the datatype for all variables as a string. Below we change the datatype for the number of maids by neighbourhood ('Dienstboden') into `xsd:float`.
+By default CoW reports the datatype for all variables as a string. Below we change the datatype of the number of maids by neighbourhood ('Dienstboden') into `xsd:float`:
 ```
       {
         "@id": "https://iisg.amsterdam/buurt6.csv/column/Dienstboden", 
