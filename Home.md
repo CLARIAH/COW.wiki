@@ -11,4 +11,4 @@ buurt-d	               1.37
 ```
 Where 'properties_name_in_uri' contains names of neighbourhoods in Amsterdam in the 19th century and 'Dienstboden' refers to the number of maids within a neighbourhood.
 
-The wiki is still being expanded on, so please leave your thoughts and comments as [issues](https://github.com/CLARIAH/COW/issues).
+The wiki is still being expanded on, so please leave your thoughts and comments as [issues](https://github.com/CLARIAH/COW/issues/new).
