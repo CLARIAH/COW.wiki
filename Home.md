@@ -15,6 +15,6 @@ buurt-d                |  1,37
 Where 'properties_name_in_uri' contains names of neighbourhoods in Amsterdam in the 19th century and 'Dienstboden' refers to the number of maids within a neighbourhood.
 
 ### Notice: 
-CoW doesn't moo for anyone. If you have never heard of Linked Data AND easily put off by computer code, we believe it will be hard to work with CoW. We recommend some training first (basically anywhere, but you could follow one of our 1-day workshops). That said, with some introduction, anyone with a BA in history should be able to run CoW and create Linked Data.
+CoW doesn't moo for anyone. If you have never heard of Linked Data AND are easily put off by computer code, we believe it will be hard to work with CoW. We recommend some training first (basically anywhere, but you could follow one of our 1-day workshops). That said, with some introduction, anyone with a BA in history should be able to run CoW and create Linked Data.
 
 The wiki is still being expanded on, so please leave your thoughts and comments as [issues](https://github.com/CLARIAH/COW/issues/new).
