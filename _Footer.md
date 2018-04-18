@@ -1,1 +1,1 @@
-https://datalegend.net
+CoW is build on QBer, part of the [datalegend ecosystem for historical statistics](http://www.websemanticsjournal.org/index.php/ps/article/view/517). For more tools, datasets and infrastructure please visit https://datalegend.net. datalegend is a work package within [CLARIAH](http://clariah.nl) a [back-to-back](https://www.nwo.nl/en/news-and-events/news/2018/04/national-roadmap-138-million-euros-for-ten-top-research-facilities.html) NWO funded large research facility (#184.033.101)
