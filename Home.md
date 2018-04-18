@@ -1,6 +1,6 @@
 Welcome to the CoW wiki!
 
-This wiki adds to the [CoW documentation](http://csvw-converter.readthedocs.io/en/latest/) hands-on examples of transposing csv's into Linked Data. On the right hand side of the page you see the topics addressed. The examples are based on the following two columns by 4 rows dataset:
+This wiki adds to the [CoW documentation](http://csvw-converter.readthedocs.io/en/latest/) hands-on examples of transposing csv's into Linked Data and our [workshop slides](https://github.com/CLARIAH/COW/tree/master/docs/teaching). On the right hand side of the page you see the topics addressed. The examples are based on the following two columns by 4 rows dataset:
 
 ```
 properties_name_in_uri Dienstboden
