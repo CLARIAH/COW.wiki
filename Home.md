@@ -5,11 +5,11 @@ This wiki adds to the [CoW documentation](http://csvw-converter.readthedocs.io/e
 The examples are based on the following two columns by four rows dataset:
 
 ```
-properties_name_in_uri,     Dienstboden
-buurt-a,                    1,5
-buurt-b,                    2,32
-buurt-c,                    1,96
-buurt-d,                    1,37
+properties_name_in_uri     Dienstboden
+buurt-a                    1,5
+buurt-b                    2,32
+buurt-c                    1,96
+buurt-d                    1,37
 ```
 Where 'properties_name_in_uri' contains names of neighbourhoods in Amsterdam in the 19th century and 'Dienstboden' refers to the number of maids within a neighbourhood.
 
