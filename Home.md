@@ -6,7 +6,9 @@ The examples in the next sections are based on the following two columns by four
 
 ```
 properties_name_in_uri     Dienstboden
+
 ***
+
 buurt-a                    1,5
 buurt-b                    2,32
 buurt-c                    1,96
