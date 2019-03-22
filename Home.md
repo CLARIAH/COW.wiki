@@ -21,7 +21,7 @@ personID | surname | male | occupation
 012      | Fumes   | 0    | chimney sweep
 013      | Careful | 1    | nurse
 017      | Bushman | 1    | shrubber
-019      | Oak     | 0    | woordturner
+019      | Oak     | 0    | woodturner
 ```
 ### Notice: 
 CoW doesn't moo for anyone. If you have never heard of Linked Data AND are easily put off by computer code, we believe it will be hard to work with CoW. This is a [good place](https://github.com/CLARIAH/COW/wiki/0.-from-plain-to-Linked-Data:-CoW-and-cattle) to start, but we recommend some training first (basically anywhere, but you could follow one of our 1-day workshops). That said, with some introduction, anyone with a BA in history should be able to run CoW and create Linked Data.
