@@ -2,7 +2,7 @@ Welcome to the CoW wiki!
 
 This wiki adds to the [CoW documentation](http://csvw-converter.readthedocs.io/en/latest/) and [workshop slides](https://github.com/CLARIAH/COW/tree/master/docs/teaching), hands-on examples of transposing csv's into Linked Data. On the right hand side of the page you see the topics addressed. [Topic 0](https://github.com/CLARIAH/COW/wiki/0.-from-plain-to-Linked-Data:-CoW-and-cattle) covers how the process of creating Linked Data works, while the remainder of the topics focus on augmenting your Linked Data.
 
-The examples in the next sections are based on the following two columns by four rows dataset [buurt.csv](https://github.com/CLARIAH/COW/blob/master/buurt.csv):
+The examples in the next sections are based on the following two columns by four rows dataset [buurt.csv](https://github.com/CLARIAH/COW/blob/base/examples/buurt.csv):
 
 ```
 properties_name_in_uri |  Dienstboden
@@ -14,7 +14,7 @@ buurt-d                |  1,37
 ```
 Where 'properties_name_in_uri' contains names of neighbourhoods in Amsterdam in the 19th century and 'Dienstboden' refers to the number of maids within a neighbourhood.
 
-Occasionally, we use another [example file](https://github.com/CLARIAH/COW/blob/master/cow_person_example.csv):
+Occasionally, we use another [example file](https://github.com/CLARIAH/COW/blob/base/examples/cow_person_example.csv):
 ```
 personID | surname | male | occupation
 ------------------------------------------
