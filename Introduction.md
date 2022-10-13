@@ -1,5 +1,3 @@
-# Introduction
-
 CSV on the Web (CoW) was developed for academic researchers, and in particular for historians. The goal of the tool is to encourage researchers to change their working practices. Instead of compiling only tabular data, CoW now allows anyone to transition to Linked Data. 
 
 The introduction briefly explains [Linked Data](#what-is-linked-data), addresses the concept of [FAIR data](how-can-linked-data-also-be-fair-data), explains the [process](#cow) of converting tabular data to Linked Data, and gives an overview of the [wiki structure](#contents).
