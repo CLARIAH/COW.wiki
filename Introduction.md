@@ -27,27 +27,6 @@ The [Docker image](http://cattle.datalegend.net) follows exactly the three steps
 2. To modify your JSON schema in ruminator, click on red cow button (or the name of the .csv file). More information on the template format can be found [here](https://csvw-converter.readthedocs.io/en/latest/#the-schema). After finishing your edits, click the “done” button (this will redirect you back to cattle).
 3. Click the “Convert” button to create the RDF file based on the JSON file you created in step 2 and the already uploaded .csv file. You can change the format of the downloaded RDF file using the “Advanced features” button.
 
-
 From the next section onwards, we'll explain the various parts of the JSON-schema and how to augment it.
-
-## Contents
-1. Adapting the Metadata
-   - Base URI
-   - Prefixes
-   - Datatypes
-   - Column Titles and Descriptions
-   - Triples
-        - Subject (aboutURL)
-        - Predicate (propertyURL)
-        - Object (valueURL/CSVW: value)
-2. Enriching the Data
-    - Adding Data using Virtual Columns
-    - Adding Provenance
-3. Additional Features
-    - Converting CSVs containing URIs
-    - Choosing other RDF types
-4. Tutorial 
-    -  Linking 1921 Death Duty Data to Civil Registry Data
-5. FAQ
 
 [1] V. Kashyap, C. Bussler, and M. Moran. 2008. [The Semantic Web](https://vdoc.pub/documents/the-semantic-web-semantics-for-data-and-services-on-the-web-3p9h7iulq1ig): Semantics for Data and Services on the Web. Data-Centric Systems and Applications. Springer Berlin Heidelberg, 2008, 3.
