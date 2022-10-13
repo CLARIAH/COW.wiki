@@ -1,6 +1,6 @@
 Welcome to the CoW wiki!
 
-This wiki adds to the [CoW documentation](http://csvw-converter.readthedocs.io/en/latest/) and [workshop slides](https://github.com/CLARIAH/COW/tree/master/docs/teaching), hands-on examples of transposing csv's into Linked Data. On the right hand side of the page you see the topics addressed. [Topic 0](https://github.com/CLARIAH/COW/wiki/0.-from-plain-to-Linked-Data:-CoW-and-cattle) covers how the process of creating Linked Data works, while the remainder of the topics focus on augmenting your Linked Data.
+This wiki adds to the [CoW documentation](http://csvw-converter.readthedocs.io/en/latest/) and [workshop slides](https://github.com/CLARIAH/COW/tree/master/docs/teaching), hands-on examples of transposing csv's into Linked Data. On the right hand side of the page you see the topics addressed. The [introduction](https://github.com/CLARIAH/COW/wiki/introduction) covers how the process of creating Linked Data works, while the remainder of the topics focus on augmenting your Linked Data.
 
 The examples in the next sections are based on the following two columns by four rows dataset [buurt.csv](https://github.com/CLARIAH/COW/blob/base/examples/buurt.csv):
 
