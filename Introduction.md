@@ -7,11 +7,7 @@ Linked Data was conceived by [Tim Berners-Lee](https://www.ted.com/talks/tim_ber
 
 > The Semantic Web is a vision: the idea of having data on the Web defined and linked in a way that it can be used by machines not just for display purposes, but also for automation, integration and reuse of data across various applications.[[1](#1)]
 
-The Semantic Web is based on the Resource Description Framework (RDF) consisting of triples. A triple contains a subject (i.e. William Shakespeare), a predicate or property (i.e. is a) and an object or value (i.e. Playwright). Each part of the triple can be a Uniform Resource Identifier (URI) that may or may not link to a URL. In order to create linked data sets, you need several tools from the semantic web stack visualized [here](https://en.wikipedia.org/wiki/Semantic_Web_Stack).
-
-![Semantic Web Stack](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Semantic_web_stack.svg/405px-Semantic_web_stack.svg.png)
-
-CoW takes care of nearly all grey zones of the Semantic Web Stack above. There is no need to worry about the data interchange, taxonomies, ontologies, or rules when you just get started. However, you still need to determine the identifiers or URIs, and you can adapt the metadata or JSON-schema file. You also need to query the data using other tools.
+The Semantic Web is based on the Resource Description Framework (RDF) consisting of triples. A triple contains a subject (i.e. William Shakespeare), a predicate or property (i.e. is a) and an object or value (i.e. Playwright). Each part of the triple can be a Uniform Resource Identifier (URI) that may or may not link to a URL.
 
 ## How can Linked Data also be FAIR Data
 
