@@ -16,16 +16,16 @@ The FAIR principles advise any researcher to make their data findable, accessibl
 ### CoW
 To create Linked Data from your .csv file, we follow a three step procedure.
 1. We ask CoW to generate a JSON-schema (a sort of recipe) based on our .csv file.
-2. We improve on this automatically derived JSON-schema, by manually adding the specificities of our .csv such as provenance, and links to other data. 
+2. We improve on this automatically derived JSON-schema, by manually adding the specifics of our .csv such as provenance, and links to other data. 
 3. We ask CoW to generate Linked Data, based on our .csv file and bespoke JSON-schema.
 
 The process of converting a .csv file to Linked Data thus requires a piece of software called CoW. While the installation instructions are provided, for people not used to working with the command line it has proved to be a hassle. We therefore provide an image in a virtualization engine that allows you to use CoW without installing it. The image is hosted by [Docker](https://docs.docker.com/get-docker), and available [here](https://github.com/CLARIAH/datalegendtools).
 
 ### Docker
-The [Docker image](http://localhost:3000/wetty) follows the same three steps mentioned above:
-1. Copy the file path of the .csv file you want to upload from your computer. You can then choose to manually modify the JSON-schema (that will be automatically created) using the “Upload” button, or to directly generate and download an RDF version of your .csv file using the “Convert” button.
-2. To modify your JSON schema in ruminator, click on red cow button (or the name of the .csv file). More information on the template format can be found [here](https://csvw-converter.readthedocs.io/en/latest/#the-schema). After finishing your edits, click the “done” button (this will redirect you back to cattle).
-3. Click the “Convert” button to create the RDF file based on the JSON file you created in step 2 and the already uploaded .csv file. You can change the format of the downloaded RDF file using the “Advanced features” button.
+The Docker image has to be set up correctly before getting started (see [sharing files between the host and the container](https://github.com/CLARIAH/datalegendtools)). Next, follow the same three steps mentioned above:
+1. Copy the file path of the .csv file you want to upload from the shared folder. In your browser ask CoW to create the JSON-schema based on this .csv file.
+2. To modify the JSON-schema, open the metadata file from the shared folder on your computer. More information on the template format can be found [here](https://csvw-converter.readthedocs.io/en/latest/#the-schema).
+3. In the browser ask CoW to generate Linked Data. The .nq file will be in the shared folder on your computer.
 
 From the next section onwards, we'll explain the various parts of the JSON-schema and how to augment it.
 
