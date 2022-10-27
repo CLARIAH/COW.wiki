@@ -5,7 +5,11 @@ Linked Data was conceived by [Tim Berners-Lee](https://www.ted.com/talks/tim_ber
 
 > The Semantic Web is a vision: the idea of having data on the Web defined and linked in a way that it can be used by machines not just for display purposes, but also for automation, integration and reuse of data across various applications.[[1](#1)]
 
-The Semantic Web is based on the Resource Description Framework (RDF) consisting of triples. A triple contains a subject (i.e. Fumes), a predicate or property (i.e. has occupation) and an object or value (i.e. chimney sweep). Each part of the triple can be a Uniform Resource Identifier (URI) that may or may not link to a URL.
+The Semantic Web is based on the Resource Description Framework (RDF) consisting of triples. A triple contains a subject (i.e. Fumes), a predicate or property (i.e. has occupation) and an object or value (i.e. chimney sweep). 
+
+![Triple: subject - predicate - object. Triple example: Fumes - has occupation - chimney sweep. Fumes - gender - Male. Code: :Fumes : hasOccupation :chimney_sweep. :Fumes :gender :Male.](docs/teaching/img/triple_schema.png)
+
+Each part of the triple can be a Uniform Resource Identifier (URI) that may or may not link to a URL.
 
 ## How can Linked Data also be FAIR Data
 
