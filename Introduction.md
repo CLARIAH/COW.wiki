@@ -7,7 +7,7 @@ Linked Data was conceived by [Tim Berners-Lee](https://www.ted.com/talks/tim_ber
 
 The Semantic Web is based on the Resource Description Framework (RDF) consisting of triples. A triple contains a subject (i.e. Fumes), a predicate or property (i.e. has occupation) and an object or value (i.e. chimney sweep). 
 
-![Triple: subject - predicate - object. Triple example: Fumes - has occupation - chimney sweep. Fumes - gender - Male. Code: :Fumes : hasOccupation :chimney_sweep. :Fumes :gender :Male.](docs/teaching/img/triple_schema.png)
+![Triple: subject - predicate - object. Triple example: Fumes - has occupation - chimney sweep. Fumes - gender - Male. Code: :Fumes : hasOccupation :chimney_sweep. :Fumes :gender :Male.](https://github.com/CLARIAH/COW/blob/base/docs/teaching/img/triple_schema.png)
 
 Each part of the triple can be a Uniform Resource Identifier (URI) that may or may not link to a URL.
 
