@@ -32,7 +32,7 @@ personID | surname | male | occupation
    - Creating Linked Data
         - CoW
         - Docker
-1. Adapting the Metadata
+1. [Adapting the Metadata](https://github.com/CLARIAH/COW/wiki/1.-Adapting-the-Metadata)
    - Base URI
    - Prefixes
    - Datatypes
