@@ -27,28 +27,32 @@ personID | surname | male | occupation
 
 ## Contents
 [Introduction](https://github.com/CLARIAH/COW/wiki/Introduction)
-   - What is Linked Data
-   - FAIR Data
-   - Creating Linked Data
-        - CoW
-        - Docker
+   - [What is Linked Data](https://github.com/CLARIAH/COW/wiki/Introduction#what-is-linked-data)
+   - [FAIR Data](https://github.com/CLARIAH/COW/wiki/Introduction#how-can-linked-data-also-be-fair-data)
+   - [Creating Linked Data](https://github.com/CLARIAH/COW/wiki/Introduction#creating-linked-data)
+        - [CoW](https://github.com/CLARIAH/COW/wiki/Introduction#cow)
+        - [Docker](https://github.com/CLARIAH/COW/wiki/Introduction#docker)
 1. [Adapting the Metadata](https://github.com/CLARIAH/COW/wiki/1.-Adapting-the-Metadata)
-   - Base URI
-   - Prefixes
-   - Datatypes
-   - Column Titles and Descriptions
-   - Triples
-        - Subject (aboutURL)
-        - Predicate (propertyURL)
-        - Object (valueURL/CSVW: value)
-2. Enriching the Data
-    - Adding Data using Virtual Columns
-    - Adding Provenance
+   - [Base URI](https://github.com/CLARIAH/COW/wiki/1.-Adapting-the-Metadata#base-uri)
+   - [Prefixes](https://github.com/CLARIAH/COW/wiki/1.-Adapting-the-Metadata#prefixes)
+   - [Datatypes](https://github.com/CLARIAH/COW/wiki/1.-Adapting-the-Metadata#data-types)
+   - [Column Titles and Descriptions](https://github.com/CLARIAH/COW/wiki/1.-Adapting-the-Metadata#column-titles-and-descriptions)
+   - [Triples](https://github.com/CLARIAH/COW/wiki/1.-Adapting-the-Metadata#triples)
+        - [Subject (aboutURL)](https://github.com/CLARIAH/COW/wiki/1.-Adapting-the-Metadata#subject-abouturl)
+        - [Predicate (propertyURL)](https://github.com/CLARIAH/COW/wiki/1.-Adapting-the-Metadata#predicate-propertyurl)
+        - [Object (valueURL/CSVW: value)](https://github.com/CLARIAH/COW/wiki/1.-Adapting-the-Metadata#object-valueurl--csvwvalue)
+2. [Enriching the Data](https://github.com/CLARIAH/COW/wiki/2.-Enriching-the-Data)
+    - [Virtual Columns](https://github.com/CLARIAH/COW/wiki/2.-Enriching-the-Data#virtual-columns)
+    - [Adding Provenance](https://github.com/CLARIAH/COW/wiki/2.-Enriching-the-Data#adding-provenance)
+        - [Publisher](https://github.com/CLARIAH/COW/wiki/2.-Enriching-the-Data#publisher)
+        - [Creator](https://github.com/CLARIAH/COW/wiki/2.-Enriching-the-Data#creator)
+        - [References](https://github.com/CLARIAH/COW/wiki/2.-Enriching-the-Data#references)
 3. Tutorial 
     -  Linking 1921 Death Duty Data to Civil Registry Data
-4. Additional Features
-    - Converting CSVs containing URIs
-    - Choosing other RDF types
+4. [Additional Features](https://github.com/CLARIAH/COW/wiki/4.-Additional-Features)
+    - [Converting CSVs containing URIs](https://github.com/CLARIAH/COW/wiki/4.-Additional-Features#converting-csvs-containing-uris)
+    - [Choosing other RDF types](https://github.com/CLARIAH/COW/wiki/4.-Additional-Features#choosing-other-rdf-types)
+        - [Triple notations](https://github.com/CLARIAH/COW/wiki/4.-Additional-Features#triple-notations)
 5. FAQ
 
 ### Notice 
