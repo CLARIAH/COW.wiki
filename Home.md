@@ -47,12 +47,12 @@ personID | surname | male | occupation
         - [Publisher](https://github.com/CLARIAH/COW/wiki/2.-Enriching-the-Data#publisher)
         - [Creator](https://github.com/CLARIAH/COW/wiki/2.-Enriching-the-Data#creator)
         - [References](https://github.com/CLARIAH/COW/wiki/2.-Enriching-the-Data#references)
-3. Tutorial 
+3. [Additional Features](https://github.com/CLARIAH/COW/wiki/3.-Additional-Features)
+    - [Converting CSVs containing URIs](https://github.com/CLARIAH/COW/wiki/3.-Additional-Features#converting-csvs-containing-uris)
+    - [Choosing other RDF types](https://github.com/CLARIAH/COW/wiki/3.-Additional-Features#choosing-other-rdf-types)
+        - [Triple notations](https://github.com/CLARIAH/COW/wiki/3.-Additional-Features#triple-notations)
+4. Tutorial 
     -  Linking 1921 Death Duty Data to Civil Registry Data
-4. [Additional Features](https://github.com/CLARIAH/COW/wiki/4.-Additional-Features)
-    - [Converting CSVs containing URIs](https://github.com/CLARIAH/COW/wiki/4.-Additional-Features#converting-csvs-containing-uris)
-    - [Choosing other RDF types](https://github.com/CLARIAH/COW/wiki/4.-Additional-Features#choosing-other-rdf-types)
-        - [Triple notations](https://github.com/CLARIAH/COW/wiki/4.-Additional-Features#triple-notations)
 5. FAQ
 
 ### Notice 
