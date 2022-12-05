@@ -47,6 +47,8 @@ personID | surname | male | occupation
         - [Publisher](https://github.com/CLARIAH/COW/wiki/2.-Enriching-the-Data#publisher)
         - [Creator](https://github.com/CLARIAH/COW/wiki/2.-Enriching-the-Data#creator)
         - [References](https://github.com/CLARIAH/COW/wiki/2.-Enriching-the-Data#references)
+    - [Dates](https://github.com/CLARIAH/COW/wiki/2.-Enriching-the-Data#dates)
+    - [Geographical Information](https://github.com/CLARIAH/COW/wiki/2.-Enriching-the-Data#geographical-information) 
 3. [Additional Features](https://github.com/CLARIAH/COW/wiki/3.-Additional-Features)
     - [Converting CSVs containing URIs](https://github.com/CLARIAH/COW/wiki/3.-Additional-Features#converting-csvs-containing-uris)
     - [Choosing other RDF types](https://github.com/CLARIAH/COW/wiki/3.-Additional-Features#choosing-other-rdf-types)
