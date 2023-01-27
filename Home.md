@@ -55,8 +55,15 @@ personID | surname | male | occupation
     - [Choosing other RDF types](https://github.com/CLARIAH/COW/wiki/3.-Additional-Features#choosing-other-rdf-types)
         - [Triple notations](https://github.com/CLARIAH/COW/wiki/3.-Additional-Features#triple-notations)
 4. Tutorial 
-    -  Linking 1921 Death Duty Data to Civil Registry Data
-5. FAQ
+    - Linking 1921 Death Duty Data to Civil Registry Data
+5. [FAQ](https://github.com/CLARIAH/COW/wiki/FAQ)
+    - [Filling with Leading Zeros](#filling-with-leading-zeros)
+    - [Skipping NULL Values](#skipping-null-values)
+        - [NULL in Rows](#null-in-rows)
+        - [NULL in Multiple Columns](#null-in-multiple-columns)
+        - [NULL in Virtual Column](#null-in-virtual-column)
+
+**Next**: [Introduction](https://github.com/CLARIAH/COW/wiki/Introduction)
 
 ### Notice 
 
